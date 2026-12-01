@@ -1,0 +1,19 @@
+# LoFT
+
+LFM3-1.7B multi-professor merge using TIES on lfm3-final-v2. CPU-only fine-tuning experiment.
+
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-34a853?style=for-the-badge&labelColor=0b1f4d&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-ea4335?style=for-the-badge&labelColor=0b1f4d&logo=open-source-init&logoColor=white)](LICENSE)
+[![TIES](https://img.shields.io/badge/TIES-merge-4285f4?style=for-the-badge&labelColor=0b1f4d&logo=python&logoColor=white)](https://github.com/MlkBlk-IT)
+[![CPU](https://img.shields.io/badge/CPU-only-34a853?style=for-the-badge&labelColor=0b1f4d&logo=cpu&logoColor=white)](https://en.wikipedia.org/wiki/Central_processing_unit)
+
+<div align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" /></div>
+<p align="center">Part of the <a href="https://github.com/MlkBlk-IT">MLKBLK-IT ecosystem</a> — local-first AI infrastructure.</p>
+
+## Status
+
+Lab experiment, work in progress
+
+## License
+
+MIT
