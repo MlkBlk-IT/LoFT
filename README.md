@@ -10,6 +10,13 @@ LFM3-1.7B multi-professor merge using TIES on lfm3-final-v2. CPU-only fine-tunin
 <div align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" /></div>
 <p align="center">Part of the <a href="https://github.com/MlkBlk-IT">MLKBLK-IT ecosystem</a> — local-first AI infrastructure.</p>
 
+## What's new — 2026-12-02 — Unified visuals & portfolio sync
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🎨 ecosystem | Unified profile-hosted MLKBLK banner v5 + MLKBLK-IT ecosystem cross-link | commit `8d80889` (2026-11-30) |
+| 🔄 sync | Portfolio-wide timestamp & status synchronization across all MLKBLK-IT repos | 2026-12-02 |
+
 ## Status
 
 Lab experiment, work in progress
